@@ -1,0 +1,80 @@
+/* General page style */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header style */
+header {
+    background-color: #0d6efd; /* Blue header */
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.8em;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.3em;
+    font-weight: 500;
+}
+
+/* Sections style */
+section {
+    max-width: 800px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Section headings */
+section h2 {
+    color: #0d6efd;
+    margin-bottom: 15px;
+    font-size: 1.8em;
+    text-align: center;
+}
+
+/* Skills list */
+ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+ul li {
+    display: inline-block;
+    background-color: #0d6efd;
+    color: white;
+    font-weight: bold;
+    padding: 8px 18px;
+    margin: 5px;
+    border-radius: 25px;
+    font-size: 1em;
+}
+
+/* Links in contact section */
+section a {
+    color: #0d6efd;
+    text-decoration: none;
+}
+
+section a:hover {
+    text-decoration: underline;
+}
+
+/* Contact section spacing */
+section p {
+    margin: 5px 0;
+    font-size: 1.05em;
+}
